@@ -1,0 +1,10 @@
+{
+  "name": "department-management-system-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix department-management-system run dev",
+    "build": "npm --prefix department-management-system run build",
+    "start:frontend": "npm --prefix department-management-system run dev"
+  }
+}
